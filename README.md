@@ -1,6 +1,6 @@
 # Inkyard | Workshop booking
 
-[Download the demo](https://github.com/TeagueDev/inkyard/archive/refs/heads/main.zip) · Extract the ZIP and open **index.html** in your browser.
+[Open live demo](https://teaguedev.github.io/inkyard/) · [Download the demo](https://github.com/TeagueDev/inkyard/archive/refs/heads/main.zip) · Extract the ZIP and open **index.html** in your browser.
 
 A responsive reservation demo for a fictional print studio. Open index.html locally. No build, account or external service required.
 
@@ -16,4 +16,4 @@ With Node 24 and Edge on Windows or Chrome on Linux, run `npm ci` and `npm run c
 
 ![Confirmation](confirmed.png)
 
-The optional CI and merge checks are stored as inactive templates in .github/workflow-templates. All tests run locally.
+GitHub Actions runs CI on pull requests. Automatic merging is disabled by default.
