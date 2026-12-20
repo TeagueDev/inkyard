@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Inkyard | Print workshops</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0 auto;
+      background: #faf7ed;
+      color: #202625;
+      font:
+        16px 'Segoe UI',
+        sans-serif;
+      max-width: 1250px;
+      padding: 0 4%;
+    }
+    header,
+    footer,
+    nav,
+    section,
+    article,
+    aside {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid;
+    }
+    b {
+      font: 900 34px Arial;
+      letter-spacing: -2.4px;
+    }
+    b span {
+      color: #e9532e;
+    }
+    small,
+    label,
+    footer {
+      font:
+        bold 12px Consolas,
+        monospace;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+    }
+    h1,
+    h2 {
+      font: normal clamp(39px, 5.3vw, 78px) / 1 Georgia;
+      letter-spacing: -0.055em;
+      margin: 35px 0 27px;
+    }
+    h1 i {
+      color: #c74322;
+    }
+    h2 {
+      font-size: 34px;
+      margin: 8px 0 13px;
+    }
+    button,
+    input,
+    select {
+      font: 600 15px 'Segoe UI';
+      color: inherit;
+      cursor: pointer;
+      background: none;
+      border: 1px solid #c9c8bd;
+      border-radius: 7px;
+      padding: 13px 18px;
+    }
+    button:hover,
+    button.on {
+      border-color: #192825;
+      background: #192825;
+      color: white;
+    }
+    nav {
+      justify-content: start;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+    nav button {
+      border-radius: 40px;
+      padding: 10px 19px;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5%;
+    }
+    svg {
+      width: 100%;
+      display: block;
+    }
+    figure {
+      margin: 0;
+    }
+    figcaption {
+      margin: 13px 0;
+      display: flex;
+      justify-content: space-between;
+    }
+    p {
+      color: #56584f;
+      line-height: 1.55;
+      margin: 0 0 19px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #ccc9bc;
+      margin: 19px 0;
+    }
+    section {
+      gap: 8px;
+      margin: 11px 0 20px;
+    }
+    section button {
+      flex: 1;
+      padding: 12px 5px;
+      font-weight: 400;
+      font-size: 14px;
+    }
+    section strong {
+      display: block;
+      font-size: 20px;
+      margin-top: 4px;
+    }
+    article {
+      justify-content: start;
+      gap: 6px;
+      margin: 10px 0 15px;
+    }
+    article button {
+      font-size: 14px;
+      padding: 11px;
+      flex: 1;
+    }
+    aside {
+      margin: 15px 0;
+    }
+    aside strong {
+      font: 27px Georgia;
+    }
+    .cta {
+      width: 100%;
+      background: #e0542b;
+      border: 0;
+      color: white;
+      font-size: 17px;
+      padding: 16px;
+    }
+    footer {
+      margin: 40px 0 20px;
+      padding-top: 18px;
+      border-top: 1px solid;
+      color: #57594c;
+      font-size: 11px;
+    }
+    dialog {
+      width: min(430px, 92%);
+      background: #faf7ed;
+      border: 0;
+      padding: 32px;
+      border-radius: 12px;
+    }
+    dialog::backdrop {
+      background: #12262195;
+    }
+    input {
+      width: 100%;
+      margin: 10px 0 20px;
+    }
+    dialog button {
+      margin: 5px 0;
+    }
+    select {
+      padding: 8px;
+    }
+    #ticket {
+      border-top: 4px solid #e0542b;
+      padding: 26px 0;
+      overflow-wrap: anywhere;
+    }
+    #ticket p {
+      white-space: pre-line;
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+    @media (max-width: 800px) {
+      main {
+        display: block;
+      }
+      figure {
+        margin-bottom: 24px;
+      }
+      svg {
+        max-height: 320px;
+        background: #efe7d3;
+      }
+      header small {
+        font-size: 10px;
+      }
+      nav {
+        gap: 5px;
+      }
+      nav button {
+        font-size: 13px;
+        padding: 9px 12px;
+      }
+      article {
+        flex-wrap: wrap;
+      }
+      article button {
+        min-width: 90px;
+      }
+      footer {
+        font-size: 9px;
+      }
+    }
+  </style>
+  <header><b>inky<span>✳</span>ard</b><small>Independent print studio</small></header>
+  <h1>Make a print. <i>Take it home.</i></h1>
+  <nav id="classes"></nav>
+  <main>
+    <figure>
+      <svg
+        viewBox="0 0 520 510"
+        role="img"
+        aria-label="Original two-ink poster of a coastal sunset"
+      >
+        <defs>
+          <pattern id="stripe" width="6" height="4" patternUnits="userSpaceOnUse">
+            <path d="M0 1H6" stroke="currentColor" stroke-width="2" />
+          </pattern>
+          <filter id="grain">
+            <feTurbulence baseFrequency=".64" numOctaves="3" stitchTiles="stitch" />
+          </filter>
+        </defs>
+        <rect width="520" height="510" fill="#ede3c9" />
+        <g fill="currentColor">
+          <text x="27" y="38" font-family="Consolas" font-size="14" letter-spacing="3">
+            INKYARD PRESS
+          </text>
+          <text id="edition" x="393" y="38" font-family="Consolas" font-size="14"></text>
+          <path d="M28 55H492" stroke="currentColor" />
+          <circle id="sun" cx="332" cy="208" r="113" fill="#f05b29" />
+          <path d="M0 218L54 208L95 171L131 183L222 259L281 286H0Z" />
+          <path d="M0 287H520V445H0Z" fill="url(#stripe)" />
+          <path
+            d="M520 245L461 257L420 309L376 335L309 360L259 395L210 413L94 430L0 462V510H520Z"
+          />
+          <path d="M0 308L61 341L89 371L140 390L176 441L0 478Z" />
+          <g stroke="#ede3c9" stroke-width="3">
+            <path
+              d="M265 299h121M299 306h77M282 317h69M317 325h43M265 330h61M298 339h45M305 346h18"
+            />
+          </g>
+          <g fill="none" stroke="currentColor" stroke-width="4">
+            <path d="M115 128q16 -3 24 11q8 -15 23 -13M176 110q10 0 16 9q7 -12 18 -11" />
+          </g>
+          <text
+            x="25"
+            y="485"
+            font-family="Georgia"
+            font-size="54"
+            fill="#ede3c9"
+            letter-spacing="-3"
+          >
+            Pacific Light
+          </text>
+          <text x="415" y="480" fill="#ede3c9" font-family="Consolas">A3 / 02</text>
+        </g>
+        <rect width="520" height="510" filter="url(#grain)" opacity=".23" />
+      </svg>
+      <figcaption><small>Pacific Light series</small><small>Two inks / A3</small></figcaption>
+    </figure>
+    <div>
+      <small id="meta"></small>
+      <h2 id="name"></h2>
+      <p id="desc"></p>
+      <div id="picker">
+        <hr />
+        <small id="month"></small>
+        <section id="days"></section>
+        <small>Start time · studio local</small>
+        <article id="times"></article>
+        <aside>
+          <label for="qty">Guests</label
+          ><select id="qty"></select
+          ><strong id="price"></strong>
+        </aside>
+        <button class="cta" id="reserve">Reserve seats &nbsp; ↗</button>
+      </div>
+      <div id="ticket" hidden>
+        <small>Demo reservation saved</small>
+        <h2 id="guest"></h2>
+        <p id="summary"></p>
+        <button id="cancel">Cancel reservation</button>
+      </div>
+    </div>
+  </main>
+  <footer>Inkyard &nbsp; / &nbsp; Portfolio demo <span>Local only · No charges</span></footer>
+  <dialog>
+    <form>
+      <h2 id="prompt"></h2>
+      <p id="details"></p>
+      <label
+        >Sample first name<input
+          maxlength="32"
+          required
+          pattern=".*\S.*"
+          placeholder="Alex" /></label
+      ><button type="submit" class="cta" id="confirm"></button
+      ><button type="button" onclick="this.closest('dialog').close()">Go back</button>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</html>
