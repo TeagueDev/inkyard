@@ -85,7 +85,7 @@ function render() {
   $('desc').textContent = desc;
   $('meta').textContent = duration + ' hours   /   Beginner   /   $' + fee + ' per seat';
   $('edition').textContent = 'VOL. 0' + (course + 1);
-  document.querySelector('svg').style.color = color;
+  document.querySelector('figure svg').style.color = color;
   $('sun').setAttribute('fill', sun);
   $('ticket').hidden = !booking;
   $('picker').hidden = !!booking;

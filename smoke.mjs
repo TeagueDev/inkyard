@@ -12,6 +12,7 @@ try {
   const snap = async (name) => {
     if (process.env.CAPTURE) await p.screenshot({ path: name + '.png', fullPage: true });
   };
+  assert.equal(await p.locator('header b').innerText(), 'inkyard');
   await snap('cover');
   assert(await p.locator('[data-time="2"]').isDisabled());
   await p.selectOption('#qty', '2');
